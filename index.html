@@ -179,8 +179,8 @@
   <header class="top">
     <div>
       <div class="eyebrow">SLU602 &middot; John Terwilliger</div>
-      <h1>Week 15 Picks</h1>
-      <div class="sub">Every pick you made, the live score, and exactly what still has to happen. Tiebreaker: 49 total points, NE @ KC.</div>
+      <h1>Week 16 Picks</h1>
+      <div class="sub">Every pick you made, the live score, and exactly what still has to happen. Tiebreaker: 45 total points, NYG @ DET.</div>
     </div>
     <div class="refresh-row">
       <span id="asof"><span id="liveDot"></span>loading…</span>
@@ -203,27 +203,27 @@
 (function(){
   // ---- static pick data, taken from the uploaded pickem sheet ----
   var GAMES = [
-    {id:'g1',  away:'49ers',     awayAbbr:'SF',  home:'Chargers',  homeAbbr:'LAC', pick:'away', spread:-10.5, network:'Prime Video', kickoff:'Thu 8:15 PM ET', espn:{away:'SF',  home:'LAC'}},
-    {id:'g2',  away:'Seahawks',  awayAbbr:'SEA', home:'Eagles',    homeAbbr:'PHI', pick:'away', spread:-11.5, network:'FOX', kickoff:'Sat 5:00 PM ET', espn:{away:'SEA', home:'PHI'}},
-    {id:'g3',  away:'Bears',     awayAbbr:'CHI', home:'Bills',     homeAbbr:'BUF', pick:'home', spread:-2.5,  network:'CBS', kickoff:'Sat 8:20 PM ET', espn:{away:'CHI', home:'BUF'}},
-    {id:'g4',  away:'Bengals',   awayAbbr:'CIN', home:'Panthers',  homeAbbr:'CAR', pick:'away', spread:-3.5,  network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'CIN', home:'CAR'}},
-    {id:'g5',  away:'Dolphins',  awayAbbr:'MIA', home:'Packers',   homeAbbr:'GB',  pick:'away', spread:13.5,  network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'MIA', home:'GB'}},
-    {id:'g6',  away:'Jaguars',   awayAbbr:'JAC', home:'Texans',    homeAbbr:'HOU', pick:'home', spread:-3.5,  network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'JAX', home:'HOU'}},
-    {id:'g7',  away:'Browns',    awayAbbr:'CLE', home:'Giants',    homeAbbr:'NYG', pick:'away', spread:2.5,   network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'CLE', home:'NYG'}},
-    {id:'g8',  away:'Ravens',    awayAbbr:'BAL', home:'Steelers',  homeAbbr:'PIT', pick:'home', spread:-2.5,  network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'BAL', home:'PIT'}},
-    {id:'g9',  away:'Saints',    awayAbbr:'NO',  home:'Buccaneers',homeAbbr:'TB',  pick:'away', spread:6.5,   network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'NO',  home:'TB'}},
-    {id:'g10', away:'Colts',     awayAbbr:'IND', home:'Titans',    homeAbbr:'TEN', pick:'home', spread:-1.5,  network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'IND', home:'TEN'}},
-    {id:'g11', away:'Falcons',   awayAbbr:'ATL', home:'Commanders',homeAbbr:'WAS', pick:'away', spread:5.5,   network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'ATL', home:'WSH'}},
-    {id:'g12', away:'Jets',      awayAbbr:'NYJ', home:'Cardinals', homeAbbr:'ARI', pick:'home', spread:3.5,   network:'FOX', kickoff:'Sun 4:05 PM ET', espn:{away:'NYJ', home:'ARI'}},
-    {id:'g13', away:'Broncos',   awayAbbr:'DEN', home:'Raiders',   homeAbbr:'LV',  pick:'home', spread:6.5,   network:'CBS', kickoff:'Sun 4:25 PM ET', espn:{away:'DEN', home:'LV'}},
-    {id:'g14', away:'Cowboys',   awayAbbr:'DAL', home:'Rams',      homeAbbr:'LA',  pick:'home', spread:-3.5,  network:'CBS', kickoff:'Sun 4:25 PM ET', espn:{away:'DAL', home:'LAR'}},
-    {id:'g15', away:'Lions',     awayAbbr:'DET', home:'Vikings',   homeAbbr:'MIN', pick:'away', spread:3.5,   network:'NBC', kickoff:'Sun 8:20 PM ET', espn:{away:'DET', home:'MIN'}},
-    {id:'g16', away:'Patriots',  awayAbbr:'NE',  home:'Chiefs',    homeAbbr:'KC',  pick:'away', spread:10.5,  network:'ABC', kickoff:'Mon 8:15 PM ET', espn:{away:'NE',  home:'KC'}}
+    {id:'g1', away:'Texans', awayAbbr:'HOU', home:'Eagles', homeAbbr:'PHI', pick:'home', spread:6.5, network:'Prime Video', kickoff:'Thu 8:15 PM ET', espn:{away:'HOU', home:'PHI'}},
+    {id:'g2', away:'Packers', awayAbbr:'GB', home:'Bears', homeAbbr:'CHI', pick:'away', spread:3.5, network:'Netflix', kickoff:'Fri 1:00 PM ET', espn:{away:'GB', home:'CHI'}},
+    {id:'g3', away:'Bills', awayAbbr:'BUF', home:'Broncos', homeAbbr:'DEN', pick:'away', spread:-3.5, network:'Netflix', kickoff:'Fri 4:30 PM ET', espn:{away:'BUF', home:'DEN'}},
+    {id:'g4', away:'Rams', awayAbbr:'LA', home:'Seahawks', homeAbbr:'SEA', pick:'home', spread:-3.5, network:'FOX', kickoff:'Fri 8:15 PM ET', espn:{away:'LAR', home:'SEA'}},
+    {id:'g5', away:'Bengals', awayAbbr:'CIN', home:'Colts', homeAbbr:'IND', pick:'away', spread:-7.5, network:'NFL Network', kickoff:'Sat 4:30 PM ET', espn:{away:'CIN', home:'IND'}},
+    {id:'g6', away:'Commanders', awayAbbr:'WAS', home:'Vikings', homeAbbr:'MIN', pick:'away', spread:6.5, network:'NFL Network', kickoff:'Sat 8:00 PM ET', espn:{away:'WSH', home:'MIN'}},
+    {id:'g7', away:'Buccaneers', awayAbbr:'TB', home:'Falcons', homeAbbr:'ATL', pick:'home', spread:2.5, network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'TB', home:'ATL'}},
+    {id:'g8', away:'Panthers', awayAbbr:'CAR', home:'Steelers', homeAbbr:'PIT', pick:'away', spread:-3.5, network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'CAR', home:'PIT'}},
+    {id:'g9', away:'Browns', awayAbbr:'CLE', home:'Ravens', homeAbbr:'BAL', pick:'away', spread:2.5, network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'CLE', home:'BAL'}},
+    {id:'g10', away:'Chargers', awayAbbr:'LAC', home:'Dolphins', homeAbbr:'MIA', pick:'away', spread:-4.5, network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'LAC', home:'MIA'}},
+    {id:'g11', away:'Cardinals', awayAbbr:'ARI', home:'Saints', homeAbbr:'NO', pick:'away', spread:6.5, network:'FOX', kickoff:'Sun 1:00 PM ET', espn:{away:'ARI', home:'NO'}},
+    {id:'g12', away:'Patriots', awayAbbr:'NE', home:'Jets', homeAbbr:'NYJ', pick:'away', spread:1.5, network:'CBS', kickoff:'Sun 1:00 PM ET', espn:{away:'NE', home:'NYJ'}},
+    {id:'g13', away:'Titans', awayAbbr:'TEN', home:'Raiders', homeAbbr:'LV', pick:'home', spread:-2.5, network:'FOX', kickoff:'Sun 4:05 PM ET', espn:{away:'TEN', home:'LV'}},
+    {id:'g14', away:'49ers', awayAbbr:'SF', home:'Chiefs', homeAbbr:'KC', pick:'home', spread:3.5, network:'CBS', kickoff:'Sun 4:25 PM ET', espn:{away:'SF', home:'KC'}},
+    {id:'g15', away:'Jaguars', awayAbbr:'JAC', home:'Cowboys', homeAbbr:'DAL', pick:'away', spread:-4.5, network:'NBC', kickoff:'Sun 8:20 PM ET', espn:{away:'JAX', home:'DAL'}},
+    {id:'g16', away:'Giants', awayAbbr:'NYG', home:'Lions', homeAbbr:'DET', pick:'away', spread:6.5, network:'ABC', kickoff:'Mon 8:15 PM ET', espn:{away:'NYG', home:'DET'}}
   ];
 
-  // fallback snapshot — g1 (Thu night) already final as of the pick screenshot; rest haven't kicked off yet
+  // fallback snapshot — nothing has kicked off yet as of the pick screenshot
   var live = {
-    g1:{state:'final', away:31, home:21}, g2:{state:'pre'}, g3:{state:'pre'}, g4:{state:'pre'},
+    g1:{state:'pre'}, g2:{state:'pre'}, g3:{state:'pre'}, g4:{state:'pre'},
     g5:{state:'pre'}, g6:{state:'pre'}, g7:{state:'pre'}, g8:{state:'pre'},
     g9:{state:'pre'}, g10:{state:'pre'}, g11:{state:'pre'}, g12:{state:'pre'},
     g13:{state:'pre'}, g14:{state:'pre'}, g15:{state:'pre'}, g16:{state:'pre'}
