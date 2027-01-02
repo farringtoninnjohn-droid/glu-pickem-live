@@ -1,0 +1,886 @@
+{
+ "updated": "2027-01-02T13:33:48.249087+00:00",
+ "errors": [
+  "XTND filings: HTTP Error 400: Bad Request",
+  "ONDS filings: HTTP Error 400: Bad Request",
+  "ODYS filings: HTTP Error 400: Bad Request",
+  "NSRX filings: HTTP Error 400: Bad Request",
+  "ZIM filings: HTTP Error 400: Bad Request",
+  "NVDA filings: HTTP Error 400: Bad Request",
+  "SPCX filings: HTTP Error 400: Bad Request"
+ ],
+ "items": [
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX at $155 Trades at 11.5x 2027 Sales: The Math",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDgzeDU1WVlYc3JuMXdqc0hCYUtQMkJZWF9WUDAyU0dEWERtZXRHZ2ItLXBqNVBaaEJnMWs2T2ZTaU9vcW00aXlRc1NkOVhSaFRZNmR6VjdUdDV6eU1LYTUtQUxDSGVlOEFpR3ZsaHBtaFJ2SVlnT1hRRkhsQVBwODlrM2xjTXZDZ3c?oc=5",
+   "source": "shattered.io",
+   "time": "2027-01-02T11:05:46+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmJKWG53NS1IbEVtM0toSWk4cDVJZzFwOWc3OGZHNjFCQnhaR25BanhJOWtWR3BmYWg4eWNub0RJTU1SYkZaZmNDSFFPZjVIWlBBZXZPZEw5ZHJOLVNGZmZFTlZWVG84bWJVSWlXZHVvcVZmU3RDaHpyWTZjYmFUdkxpTElWR3JxdEZ2Z3h3aGY2RFh1T0E?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2027-01-02T08:50:01+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1ItNDZ4WUZvR08yTzVJOE5CYU1OenVrdDZXQW1WTmcxQmRYZjJjTDl1bTU2aVZXS3k2bEN2QWFGSE1DT1luckZYX051bk9VcFdLM3RyTm5yWDl4bjVEZHMwek9odW9mN2lyWFY5QWxXeURFYmxmT01fZWJnVU43aFg2WlpnN0loRUxKNnZ1Q0hadllSZ2JoOQ?oc=5",
+   "source": "FinanceFeeds",
+   "time": "2027-01-02T07:24:14+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas (NASDAQ:ONDS) Stock Lifted to \"Sell\" by Wall Street Zen",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXZQajRxY3ZuTXJMRElvUVd0bnVaLWgwVlI4UGtjQlU5SGFYaHIwazF4Smc4eXlNcjg5Mm1uaDdCNGwxMS1CenNWV1NzWGVSR0ctUTExaDR3S1lNNnpSWVdXaUtOaWk3ZFZ2RWhQYzBYa0t6b2FjeGNuQS1uVHEtUWwyckt6UG9UWGE0U09OYTJKa3phdDFlbnhIMDBIcUx2OWI5Tm9aUHR2N3JrdkVtNnBpRG9uZ2ZzcXlR?oc=5",
+   "source": "MarketBeat",
+   "time": "2027-01-02T06:25:52+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkhQeHQxNmYzd2NnbEhkdHRFaGJWUFpyQkU2V0E0WGFlMTdDVHZ0SnV6ekxka2hHWkZYY3JOR2Mzc2kzWWptclo1dkFiN1Z0Z1lQWTExVUtvcXJkRGI1TURKXzFSYzZTYXh3S0pwN2E3dUZZUFhqSXRKZktrb0VKN0NNQm1BVmFIbG5iaGdpcU55OEtYOVFiWlZKRlYzUTNJQlQwdW1rR2tMbWg3aldqUlJSVWFwd2h1ZzZ3?oc=5",
+   "source": "The Motley Fool",
+   "time": "2027-01-02T05:00:02+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RtbEVPLXV0VnRRbVdoVXZ6T0JTTGxLVTNKQW5hMlRNQ0tXVHZmUDdrV0F5cDB1ZVdzZk5tYngydVFwTllUUmZ6eXBHN1JXYnBPX0FlMGNJRVpUbEttMlRVb19NZ1dvTDlYR1BCWDZBYWNMa1dmLUF5S3hXNTBOSm81TGx5X1VTanlWT0h1M3FKdjFIRk03Zl9RRWJQWHRXUDAyQVFlaFk1NEVUMk9kekdEcTB2V3VtcVJQUkVPM1BscUtO?oc=5",
+   "source": "The Motley Fool",
+   "time": "2027-01-02T03:00:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWldoTjBiTGd4cFFOV1dxVi1rd1lyZWRtUWgwVHB4bEs2U1VtVEJyVnhBaE9mYTVjSkM5UWJUbnlnTV9MaXRheFRNdmFod2N1WVd0WHY2akptcVc0SG1iLTBiS2EweElFa3ZTS1hHRnFSZ0pURFAtUkxqSmxDWV9hSnlBZGE3RkRWNnJMaUl6UXZvTGc3M2xFeGtEN0czaGRUVy01VlluZGVvVG0xVFVJOUVxWWt1dU1OaFpGWUpZWQ?oc=5",
+   "source": "The Motley Fool",
+   "time": "2027-01-01T22:33:02+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas stock wins $15 million follow-on order for IRONWAVE",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3BUdUF6Y2xYSm9TazhYU09NWmoxdmlYTzI2UHlXQUs0M0d2ZXVvYXozRm9uUkZKRjFxaFl3d29MWGEyNFBOc3h3SWVYajl0M2wzOEVWcVJoWjdPWEJuQmxnN2E0R3ZmN0NTU3BhbklKQWVwWDZDQmx4X3o2b2VraWd2UHJqbjl2S1ZhLVVQeWlWZ3NzSEhUMlBLaGoxeGNYQW9rdHRJT2d4WG5aa3UtN1B3SW1MMngtRXRr?oc=5",
+   "source": "AD HOC NEWS",
+   "time": "2027-01-01T21:09:34+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kS3FDNzRfb19xWlFTMFhBTjJpWDhOQUpwaXZOX1VOY0R3UXJnb3VjT2ZhSGxucTE2bTVmTmNnNUdhczJESVlWcEFCdjN2NkdVWVpXOE1ac1FPYzgtMktRSDBxWGNZdnFOMWxGRVFBeUlMZFlId1Vn?oc=5",
+   "source": "BeInCrypto",
+   "time": "2027-01-01T19:08:51+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Stock To Snap Weekly Losing Streak? German Police Deal Lifts Drone Comeback Story",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaE1Wc0V1Y0tfX1VPZlM5SGt2UGRmZVBlN3FDRndrbjQwVmpEQTZkRjJpNVVSN25uY2JOVWxOcXRwQUlCMGNJZkVhOFhLMlZVMV9BQzg4RmVfMTUyMzhPSzBWSU44TTdRZzZnazR2YVNEWkxpdFVqblFUNW41WHd6cDBGamkzdkdha1QtTnJmZ1FrZU5aaGxwQlBhUndHZGZSb2NnczdmNTNVS1FTRnZwekJWSU5Sb3NqaktNM1lfeWZOcTNDbEV6TGVfWFo2dlE?oc=5",
+   "source": "Stocktwits",
+   "time": "2027-01-01T18:27:24+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
+   "source": "Stocktwits",
+   "time": "2027-01-01T18:01:33+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Is SpaceX Stock a Buy Below $160?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLaF9SbE9Ja0lfMDEzZ1cxVExkaHkzRm0wQXdzWFZVcHhDbGVjMEMzVURKREVxTWV6TEktcUM3cmdubkpZZUgybmR6dm9lX1dVR05wTXFkdEEzVjgtYzRfMTc0Wi15ZjVRLTltdDFGOE9zWjJQZW9nLXE0VnNSb0k?oc=5",
+   "source": "The Motley Fool",
+   "time": "2027-01-01T18:00:02+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Looking for Triple-Digit Upside? These Two Mid-Cap \u2018Strong Buy\u2019 Stocks Fit the Bill, Say Top Analysts",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcDBYbjdfQWRwcFk2Z0xfbFFYNUFPTlAwRTdZaFV3X0JvZmxMU1J4ejRRZmVhTi1KVzhkWVd1Z045TGk0R3o1aWlwUjVGdDdRM3dFM3VPT3loT282UGNVVjZ6RnVYNktsMFI2Ynp6YzJKNFdEU0I0NVBBLWlER1AxS3ZVczFxdlFzcUJNRUJKU1QtbDVOVlBXSnRFbVQ5VFNIcGlybGVLWHVKTDdfLWxueUswNzREZC1hZ25pN254bUZNQVZxQTdSbEFEdllTZzhkZGlBMzlRM0k2alZxcDZVUWw4LTVhcThFVmwweHo0SGRMZm0xaTBnTG01dzdhem5paHRQSlZRSW9YcDRwWWJ3?oc=5",
+   "source": "The Globe and Mail",
+   "time": "2027-01-01T17:18:59+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUxnZVhtRnZ6Zy03eWR0Z1NGa3NiVklmTVVtYkMtZXRPSXhJUVVWQTJjMDFoMmpuM205TWVEQTU3WExmQ3ZPTDRCbURkaGMyZWFrTDExOV9ZR2NXR2I5dk1kd0h2dkl6MjhfYXhWLUNSc3A2T1lpQldqbW5zVGlaV0pqYi16ZFAwREREd2tjWnZja2lGLVllYkJGWVJ4Rmt6M1hXUmQ4QQ?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2027-01-01T17:05:45+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "5 reasons to be bullish on SpaceX stock in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGhZMWVqNHVaejZfWHJOT3lkT3RoeEhSczk3WVFqQkIxS3JDS2xFTTJwRG9zWTRWbmdtY01hTWI2a1dZNWlUZHh3WDJjVjVsWUMtZFNxYTJfQ1R1NmctdWxoS3Qydi1BcWxnUmVjV0Z5a3Ixa3lNeWRDS0VHUWVNSTNCaVY3dw?oc=5",
+   "source": "Yahoo Finance UK",
+   "time": "2027-01-01T17:05:27+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Stock In The Spotlight After New Navy Contract \u2013 Everything To Know About The Deal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcExFaEdOdEJSS2lEMHNjRC1ETTVVaHpTOEo3MV9TMzNsVmM1enI2TEVfRjlXSFVVUHo1UDB3QUVzNEFhckVnSllMYkR6R0tsRGtoZlR5ZkpXdEE5R0F4UEFYVTk1SnY2QUpVR0g2QjZmWmwwUmVCd01oWEYtbjdrWmdyb0hJX01hS0FVYVh2Mko1X1RjQWt3UnJLVjZ4YlhZ?oc=5",
+   "source": "Stocktwits",
+   "time": "2027-01-01T16:19:22+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Jim Cramer's Charitable Trust Bought 245 SpaceX Shares on Dec. 28. The Stock Jumped 10% in December but Ended 2026 Down 5% Since Its June Debut",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNVpFUDZxMlV6OHlqdWJVbHd6cjhVbUZyTDFEZW93RUI3a25tQ3p0NWtFdEVDNjZ1dENYTjRlZG1TRm0xcWpWWWdzQm8yZTRUT2liYnY1T09BalM5LXVldHpuVlRTY2hrSWdMRi1JakZXaG1Gejh4alBxbWd2ZWlOTFpuMlVCTG1xU1EtUHM4VGRqenZabHc5RUNOYlRZc3lwSEtDS0ROQmJYZ0p0Qk9tLTRFNU9lS1E3OWNueXptWkREOU1PVTdsaHp2MXBjYjl0QW9UVVpYUkR0MXNFUHhYdE16bGg4M2tOMTNiUVBNVnphbWpzNHJ3YWFKTVhHaDgxdXdpQVlsSWRKeUFlS1pF?oc=5",
+   "source": "24/7 Wall St.",
+   "time": "2027-01-01T16:09:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Is Elon Musk\u2019s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5",
+   "source": "BeInCrypto",
+   "time": "2027-01-01T16:03:26+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Stock Extends Six-Week Slide \u2013 But Retail Traders Eye 'Rare Opportunity' At Seven-Month Low",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa25ibUZ3U1U4SlN0NVVWRUJUTEFYSHplTi01eFJMR1A3cVctRGozZC0yTEJzYjItQ3lsWjVjdkg1azVQZWVfWlFZMVlMeTloOXJRVkNMRWk0U09fSUF4bDZ6UngzaFFXTkl5V294YUdxWUpOQzVUMFhWbGNFMHdXWllXMThIQ1k5LW1oempHQUxwcUxKajItamV1S2EzdkVSWUpxV2lJNFNOUXc0R09TMGZ1ZGlUaU9pWlFnTTF1dU84NGpJeU5MUVBFS1daLVU0OXpmN3BMZjlpaXZmOThqd0hiMmRQQzN0cUJxdA?oc=5",
+   "source": "Stocktwits",
+   "time": "2027-01-01T15:28:29+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2027-01-01T14:37:14+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock $149: Second Day Down After Grok Report",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnZIXzVMNGlnWXZaYVl6TnEwRjhQdTdENkVMTWVMY0NfR1NrWjVLUW10Tkl3TWxPTEJxRjFvcEE0ZXhRY19tenRMVTBuc0UxSWpqUG1EeXFxSDE4VDBadUQzeEIzSnVvZlN1SXdlNlZGWU1UNl9qVU9YOEpCOFVuazRnOUZjWGk1ODhxZ2dfQmNiaG1jM0lySWRPYWI1UQ?oc=5",
+   "source": "FinanceFeeds",
+   "time": "2027-01-01T13:46:52+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2027-01-01T12:33:21+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock Forecast: Could Lunar Factories & 605 Satellites Transform SPCX?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTV3YmNGN3Z4QkVDTllnaExsd21XNUhuMDNtUmQ5RTJRRG93c0xGeW1QTVFqSXNvWDU5dDloUG84aHEtTEJhRW9wYkpibUlwUXJTb3RuYWtXVm5UY0tQMy1fVzZSZGFJNXd5WnppSUNYNkFpZUtkZ3lfWHBfMW1vaGpET0hpc0lOczhYdjA4RE5Md3JXZ3B1SWw1NW9ISFdLQ0Nib1JvT01mdw?oc=5",
+   "source": "Coinpaper",
+   "time": "2027-01-01T11:27:28+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Jan 2029 12.000 put (ONDS290119P00012000) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tMDJTUjN3V1lpM3pQa2JlR20tOWQ3SWZzaEF4Q0tVS0ZWRTBkNzVqOUlxZXQ3a3RsV05POW1nVUdjYXV4OUJVNnNJMTA4WjRPRXRnTkxoTEFuZGVIMjhtc2kxczE0dw?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "time": "2027-01-01T09:39:16+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "UMAC, RCAT, ONDS, AVAV, KTOS Stocks Rise Overnight: Trump Takes Aim At Foreign Drones With New Tariffs",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcDJoWmdEeEREeXpNRjhMbGNXY3dKSldhcllqN0hkb2JhTEpPVXNHTDQtcEpkZ1BhWm9Cc01nZ2VFOFNsMW9DMFh2eGZyakF5LU1WZjhqbzM2Rm5fSTZOb1ZmcU5rYkZQSnd1N016SGNTQjdodDdYUl9GTHZoQVZROVc1bGxRYnNkeGlRODVyUVhHbmc0OG9iV3otTVdLOGdZVElOdE5rX2hRWjN1QzNZSHNsb0tfWWpoaWZYWkE5SVg2em1VVTFxcTlaZzhaQVhzUzlfRGVCQVE1ZWNFUGJtMjVvZGtFR1BNV3VWRmo1T1BGNzA?oc=5",
+   "source": "Stocktwits",
+   "time": "2027-01-01T05:06:27+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Can you buy xAI stock? Not separately: Grok's maker is part of SpaceX, which trades as SPCX",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEV0czJtWS1hZzBOeGtMYlRycVNzcVFkY0RsM0FaUVNLbV9Ib1czNG9MeEt4dVA5cG9iVWFmS2ExaVh4dk9FV3NkbHFhbXlRX2RoYkRMTVk1bDVYQlpxSnAxZVp2c3FPcEtXRzdGYm5Kc01EMHVseU9TNl9hLUFPbTVMOVVtX18yS2tFRnFaRzRtb29LMGRB?oc=5",
+   "source": "Nacionale",
+   "time": "2027-01-01T03:31:00+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas Inc. (ONDS) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkbmltTXBJUWE3blRST05LNFMxeGUxajVzbERGX2ZNdkNvQmNNa2Z4RWVsTUtMTnBuVExDell5b3dCRkFrUkVfei0xQVhhd213anc?oc=5",
+   "source": "Yahoo Finance Australia",
+   "time": "2026-12-31T22:58:37+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFpjZXNXWlpNLXZZdDF2ek1xTEc0YnhQWWxUOU5LVWFtY2N2RDdDb3JfSDJWQ2RnM1pINWVlN0RNb1RpNjZmSHhHRnJtMDZoT3gtV05ZSzJMcjUyRjhIWTZPWnEybFVJVi1MbXFDZGp3ZndBelpEd2tvNGhLdWMzN2VRREFHVDlf?oc=5",
+   "source": "Nasdaq",
+   "time": "2026-12-31T22:53:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1YV3BCMmxoZjA2a243eG41MDcyckVPZ1RJQmRFd0RucTFSMzBxRWp5WXRZZ3dNVVJuYVpCWUhjRmxZS1lmM0dvQ0tzZW1yLVFHMWlEb1J0QW9DUUdaQlRuaWN2bVlOVnhRdnNZNFRkZm5rMHVlRC0zYnFPd0VuQmZtMFVJNi1raERCTnFISVlGRXN3Q0gzRnJR?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T21:00:40+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Why ONDS, RCAT And Other Drone Stocks Are Surging In Overnight Trading",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzBPVlRrNkFSM3Zhd2luYi16OHN5ak80blQ4MmxXNTJTVERlSEVRakVDRC1fZ0hFRXZybjdCNXhPaUFYNE5JeEo5SHppYkFiTUh2Y1c0ZTZxcm9kMFd1UURMR01rTlJ2elFRNTdfYXREaWRYYTVzVDFhdUFPRm9BRW1XMXl0M040eUo2TFhseFlsNjgzM0liLU94WDBfZWp2YzVMVWk4aTg1MUdoSENKNkxBWXVEakItU2FLckgzcWwxNzVDU0h6d3BoR1YyZw?oc=5",
+   "source": "Stocktwits",
+   "time": "2026-12-31T20:43:51+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZnVRSEFrQjRXZDl1ZFhaZXVHVW1jVXRWUDlPZHgzeVdvU0lnakpoM3Rwd0R5bE42N0RjLVE2WGt1REZkR2w4aXpmNmFHSFFwbEFEN1FlT2xPb2M3VGRCTjNfZVpfRXVFUjlPdWxmWE5IOTIyNXRBSGJqQm5BM1N4ZHhuN193UG1zN1JRVlJ1cllLUTYteWtoVF9MMElGOGk0cHdXR1c4bGdObDA4ZWt0czhfYnNyeGJEQUUySTVnZjRiRGxmWFdmRF9WdFhXOTJfbkg1bDY4NA?oc=5",
+   "source": "MarketWatch",
+   "time": "2026-12-31T20:35:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWJIaFFqdDZPcE9VRTZxc1dRSDVYNGJvdzBicGRQR0NhSVcyMmRpZWlPR0ZXM2tLY0lFMmhGVWZ5WlJLT295bWs3MENySS1GMWRQWFFpZlQ3eFM3MVY5WFBwVGZoRk5aT19ZSlM5cUQ0dW02dHY1S3VUR1ZsNE1uSFYtanZtZWF5djNQVnlFRXdZSE9jQ0VRX0lyS1ExLTNCMFdCNWlfWDUxOVRRTFJIZ2ZwRHMzZEs4T3hEQWlKajJBOE9raW55RXVrSEhXX3NweENDbDRVY2ZNNDRydjdUZ0YtQm9qOUZ5dHlfMnBn?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T20:24:02+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3hleUp6dnlmT0hwZ28tNjhRYVduLXdBUVdiUmFNMVdkSWtuZGNYbXlMbFNrMlp3MXl0UUpFbDNrYjhGb2Z3QjBMOUZkU0c0QmgtN1l1NjEtZVNyZld5T0x1ZEhCd0xHMjhLbjBKWmZVdl9WWTFEdWJyOERMS2JWaUk2SnNzeXNwci1seVViZlBJODg?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T19:50:02+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Jan 2027 3.000 call (ONDS270129C00003000) interactive stock chart",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZQjJIdDNtVTVLVi10dTliWEdLemdUMmtxbTBYNDBTZ29PSVB6S3BOdW44c1BZQVNQNndvMVA1THVfeDA0TEo3dXVrLUdTcjhkSlh1OHVXdmJRRXgxVk5YZTZ4bjQ1a29SNmczWmR3?oc=5",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-31T19:46:14+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRXUyLXhKU29TM2gzLUpxck02VUpKNnNCZlpLWWZlbW9IT2x2T09mT0xrTlB4WVdBdFROT0pGd0thOGdTU1hmY190Q0tPeEFNS2hBZ09kZ3BqYTdFUkJlTWt2ekNsMHhH?oc=5",
+   "source": "BeInCrypto",
+   "time": "2026-12-31T19:42:31+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT1dfb0NGY1VIV2I2djF0V2J1U0pOcVRKZWFHc3R6Z1NvRnFqUXpVZnUtRi1iX1A4ZW9GRmFsdnc0dTZvUlVNbU5aendmdmktZTQ5VEhLd1BRX1pjOFp6dlZzSFQ0RnVWSFBlR1pmV3lCZlFlNC1VZ09wMFA3RW9wci02TndQMFJuZFRPX1RwQ216QjhnRWVaY19VbGdEN0h6OFpfS01KQ0lVRUJwUjh2cnQ1WHI1QVhMNnRIb0pqaEFPNUVpOVhmemF3bzNSUVY1VUVJTnB2MXFEY0czT3V5RllTQ1V4cGkwdzhqaVRaOEJmUzZwcXh4aGlkbEw?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T19:00:02+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Is SpaceX Stock a Buy for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDNfYVVVMk5Va2RGQ3I0bU85ZUhkWmdVbHBVdjlIUWh0dVdKcWtyMHdaQ210WGEwdVlXZVhLemFDTkd0TXVhUEl0cFQyRGRqbUI5Y2dCV0xWNi1DNkpmYi1qOWI4a3ZQQ3RKUURuNnZIeWY3SDFSUFcyakZhZVJUM3lMQjVjakFJQm1KVHZkcVhmeXdTOTRvb1dlQUNiTlp5UDdnMk9WZDZlQkliOURuRmJTQ1Rjdw?oc=5",
+   "source": "The Globe and Mail",
+   "time": "2026-12-31T18:44:12+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas (ONDS) Stock Forecast & Analyst Price Targets",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvQWw5MkFtR043MWl6Zk8xMDFGb3QyT1NOLTFtUWNTU01HNmVIeTF5RFlfV2h0TFlLZ1QyNDB2eDU5aTd5NVQ0aEVIc3hSSGYyQ2xwYTgzS2s?oc=5",
+   "source": "TipRanks",
+   "time": "2026-12-31T17:16:53+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On?",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTgwRktsbGFpc0VTOEtiX1V6bmQ5Yk1EcEdKSjBPSlQxR1JXSzk1SmpvajFoVC0yYXFNdFk4VU1NcVBxYmh5Tl9HazBCaVIyYmwwT2FMNml4VzFWTTE2eDdWVTI1OFRMdUZNd2k5ck9hRi1vUjVmSVRrYmtGUHg4YVBsdDhsTGY4TWdjOGtFcG1YU1BOa1puMUs1TVhuR1ozbkRLTk1UR1dOMUM5bzIzM19VM2Z6Q3ZUbjhWMlZKMTBDWUJfVHJ3?oc=5",
+   "source": "Benzinga",
+   "time": "2026-12-31T17:12:28+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Jan 2027 4.000 put (ONDS270129P00004000) interactive stock chart",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RYThITzFaSy1oV3VDQ1U5dGdGS1VrWGNtWnBlWUg2dVJRRFBXSzdza1Z0Q210NU95dWV2QXR1Y1pBTzhkQnlYQndZYndrM2FSRFVFUXhlWFJZS05QaVU1MW5vdE9UNHdZMkRBeUdn?oc=5",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-31T16:36:53+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas Inc. (ONDS) Stock: Falls 4.76% Despite Stemme Acquisition Approval",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmUtR0pLbzluRDRoR3ZMZzdBZmcyeS1zWnV2a01xMGJRSnR6SkY2NFdnck9tdjNhU2VsZk9tMFRRZHktYkdNWXd4OTU5Y1B5R3F1XzVmUHdTSXN6MXNVeVdwV0kydWFCNFN6VWlUUG84OWMyWDEzZmNlOWtyQjlQRGdLSGdKdkRrMW9lNVR4Qm5GMDB5OWc?oc=5",
+   "source": "Blockonomi",
+   "time": "2026-12-31T16:32:43+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTVVbDVzeEFIOFFUcmE2VEk1eGtKWl8yYTFIdk1IMWk1WTVXU2xxX3BjMEZveE1maE9CUW5TM1BfRXdtRW1STDVrUzhNQUZpcmY5aW5DclJVQVY2dUtGN3A5cnNyVEc5QjZmaGhGTE1MZHcxRzhfeEpQa1JoYmJiMW9zM21PdWFlLS1odlNPN09fLV96WlNCNlFR?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T16:07:29+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Is Nvidia Stock a Buy Below $145?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T15:30:02+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaUJpVVl6Z3RWbVpvajhhdG1oUlRsdTJIRVl5djVia2V0WnZ6RDdyTlZ4MGlNd2ZHa0ZaX0RybmhFN1l6dXA2dU5YMHNQX2JSdDBUWi1vUUgxS1B5aWl4aUxWMTM5WTNjUzJiTGljZWdNeGdqaElPOHc3YkRHOG5sOXJ6aGhrazl2TGZoVTJYZmxJZ2JCazZpMTRtMlVmN0RkLUdkelVuZ3pHRmk4Q1pXanBudG0wSE1QclZTN29MMm1oazN5X3hBUDE1eVlUWk9pdlZPelFkTEZtd2VUUDhBWlBvdzFaS25PX2ZWN2N2VGxoU3JZWmFwcnFn?oc=5",
+   "source": "24/7 Wall St.",
+   "time": "2026-12-31T14:55:00+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock (SPCX) Slides After Report Says Staff Used Anthropic\u2019s Claude to Train Grok",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2lEbURvenFEcUh1eVV4dzNqR2FfdDRNTUVBYld6eHpmX0x3NjlJeFRhU2ZmZE9ORmpIZUJKTVZVRUQ3Y2NQMm1kV25qVWtiUVhhLWRIZ2FiZ1hXTUpTb2oxNjJLYktmclh0R3lDMC15MnR4a1lGRG9WUVZ2cWxYa25WR3RhLVZDLWpIN1NyMUplYjF4TGptNkJ5WHp5NFJwYnlyUjRfMHNwNGRLUDNkbng4ZXdCdw?oc=5",
+   "source": "TipRanks",
+   "time": "2026-12-31T14:46:47+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Nearly 5 million more Trump Accounts received two SpaceX shares. How to claim an account.",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWGp4MGJVenlNNmlkUU1PeDVOODR1OXlPSEFkU2MxY1FNRWpWSHpCa2MtQml4QzJ5Vi1saDNOb1BsanNlT0xHRWtrSTJKLXRMRjdMTnBRWXRLeFZONzdid1U2cjQ3cEtWSW9HZ0ZMX0RRMkVwTkloWm83S3E4RHRyVC1CVDNjdzVyUGR1OVRQaklXYXppbEpJYWtlMXlTbkc3LXhLeUN0MG04a05Qd21hb2R1RTFNNllfMV84alhERkQ2MWp3d283eW83Z1YtdlZPLVRXd3h5Q2F1MlhSaXBMTW5sREI5OWhtT2tRVnBDUzhaZ1FyMUE?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T14:31:09+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX: The Anthropic Fallout Could Get Ugly (NASDAQ:SPCX)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1dZb0JGc2F5Y0p0QnlLdEdUaHB4NFkwU1NsWW1tWE5HQXMxQ2R1Z3kxRGw2VUpjdTNnWFJ5Umc1akFoY0ZXemZJaVhUZUhNTlYzTXd5TDNJMTRxRm9TV3JrcmFydGdLZmlrMzFFNXgxT3lBNVdtZGszdmpyRWg0ZzR3RGpCVUU?oc=5",
+   "source": "Seeking Alpha",
+   "time": "2026-12-31T14:30:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWxfcFV5UW1Ya3ZndzJIejhRQnNlYUxjalFLY0ZEU3ljdzBHZTBXT0lOc2NKWTI2c1FYSnI0eGRvb2VGNVJKOXg1MHowT2NiN18wTHZqZE9qd1FiR3k4eGZOb3JRcW0xTFV3eWdRRFdUcExPUmFxaWJkUzRSck5qc09UbThwdzkxN21XZWhFZnFSR0d6QmNTMzlB?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T14:20:02+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Nearly 5 million more Trump Accounts received free SpaceX stock",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFRsd3JLQnNmZ04xdHBmZTRJWGNndUx1cVdhVmxVTTV4MThfUjh6cW5XRExZZUdHU243QzVBMlFLUGpDcFNRUDU3VWM3QkNuRllUd0NLWjlMa2Jkdmo4S25SQnhfazFuNDFQYVFoSHNOYVZxbFdNczZsQ2VaWS1jVzVNeHNjSHdZNDJjLVdPUm9sMG94Wko5Tk81N0RmZ1dibXAxZVJkd3M0UFhoVUM5VGdDNFJ6Z3ZkRmd4N3hKYnE?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T14:16:21+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "How US China Tariff Pause Will Impact ZIM Stock Investors",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWEpxWnZjSFBXaUQ3R2pQMlBwc0JFcHB1ZldFNkl5alVZRGJlY0VjTWNVcGZWakVSU0pCRHp1b01jaFpjTloxai1SV3JhYlRTWHIwLS1fbmktUWRqT1VfUExZQUxJbXJETzRtRmRsVjFYTm05d1dSTzZPVF9QTUxsY2pZMl8wRF8wRFpWY3h0SlczY1ptaVcyZ0U3SEkzZTJsUFdlb3hGQ3NKNDYzd2NjS1VWaXl1UFhFYkMyaHVyc0dOZjRkdVNVQkJBZDhTRDhPc3RUWnVCd0xPTlZPWkZjaktoTzNBZ9IB6wFBVV95cUxOY1RicGktQjhPaFhmeVZJbHRsV0hWa3RzMlJqVVJDel9FbzU3Y0YwQWprZUFRUnJySEdGNEF5N3lJbkRWQkVMcDhMN05EVk1waEp6OU9GQ21fUGxuZXBGQ0ZiSnBld3FmYUhPOW5wUnctTkpOSjc1SEVVZFI4NGNnS3FKU3VQanMzekZLd0oyb1RKQ0hHNU5PLW9kSWpOdnpSX2Q4SGRHVW01R1hUVkhRc0p6allMODJXZ3VZZWxEUG1lcndwSzFTbloyZV9tZ3lHSGlFdndyOUphYWFBbGhicjNuOU9WT3FhSVA0?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-31T14:10:53+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "ONDS Buys Stemme to Scale ULTRA Aircraft Production",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWNDcTVrbHZLa0FRdU5DeXBjbU9sRm5rdWRiMXVsU3luTkRYdGNFZWhuakYtNDRGS3VZYlh3VENWdkplMVB3LU9sYkxSUWNSQmdYQXBCbGtoVkplME5CZW9jamVBTWxsMmsyeERpM3ZIMkI3eTRKbHYyam1xZjlEQ192TV9kSG51Q0FYSG5COHVubGZt?oc=5",
+   "source": "GuruFocus",
+   "time": "2026-12-31T14:03:27+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas Wins German Clearance for Stemme Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDFWTXZ0dy1xZ0ZlQmRoWFNZdk5ZTF85bWtwc3VVdFZBZXdkN1VBOTlfMTU5VnZYajN4YVhUNnBsMFZfVDh6VFhvVVQxNElpRmw1MXRhbmRkbTU3dloxZUlqcmZBcTZTS0NGMFZ6UDloTzFiWHZRR2paQ0lJcFNseFVHOTkwdEhYT0VwbXNmOENQNGFKVmtERDM3LUh4bUh6NXZKaWo3bm9sRkU?oc=5",
+   "source": "StockTitan",
+   "time": "2026-12-31T13:30:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSUJtUUVnMFBuSVNFMFpCTjE0OHh2Ym9nZWlwSVlmc2N2b0ttc1pTSkNOcjBSMTZiOEJyLThTM25pNkJLdGhwRkN1Z1kySy1UYWhsVFNveDM1bjU4VDM2amxtNlZBMjhEUnR5TWZzdlo4RHYtR2RpTWF0ZThlZVpFWmxTOVJpZEo0U0dUczBJc3JrLXVzaVZPTy12V1Q5eWtr?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T13:20:02+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmZaTzc5enlQbTFHaEhPTHRCYUU2cmRpdHA2dkttUHFxM2ZYdm1qVlgxRGVGOXMzbTk5b3EwaTYtMmVCenZmY09RMGhWS1RTTU1DeFVQOU9HcnRmY1FNM195a0d6TVhucWVOdmx6OGRnbDZXamxLcEJ3VFRoM3I1LWdNWjZYLUNwSW1Zc1JzNmZpZkRKNGY3YTJQM204VlZf?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T11:50:01+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas (ONDS) Sold $1B of Stock at $16.45; Now Near $4.89",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcXBGUkdXTnFQaEpWVWNXQndSR1BQU044S1lURXhOT3lSb0Q5dWxEQXZiVXotWmV3N0xOYlhlMk40SzQ2UmM4UThLNjg3Mk52S3p6ZHNxYzZNcjVEeFF6c2F4SUJ1YUdWVWtRd0xLVmQ3STlPLWN6VENXRWVDUQ?oc=5",
+   "source": "FourWeekMBA",
+   "time": "2026-12-31T11:04:18+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas Inc Lands $15M Contract for IRONWAVE",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvX3BmSHNGNXZPcEhiSUZ1SVVYbGhWeHRBU1lhbjh0OFBHQV9YbWsxejRhRGRIeXBzVGhPTjZTRWhxbmJKbkttVFcxeF9aNG1OTk1nU3g1dWI?oc=5",
+   "source": "Israel Defense",
+   "time": "2026-12-31T11:02:26+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T11:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics (XTND) Stock Still Looks Undervalued Despite Its 71% Slump",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMTlLUml5S0x1VHozNmJHeEVSYkREOUNFcGY1RmNRQ092UEFOUV93a0ZVWHdOUWc1a3c4ZHRiaUhVMS1QRWdYVHRjbVc5ZGZOUURwcERlTDlYMzU4ZkR1c25ZcTQwOUNfZnJYNUc3Q2xObmJGNVlpRzNWdFM3RnNKd0JBbG5XUlRoTzZtTkMtR3FUQXBycnRLbU1jTEUwQU1BMTh5TWhNOHNwUkk4ZlpRdll5QzAwTm45UWJ0N3dfSGhvdmx4WHBrTF9kX1BXTkxxSXpjQVZn0gHbAUFVX3lxTFBsYmFMTEdDOFVoSlZHekItSTB4UUtaVEVRSksxSFFsMUhQaDhaZllTQ1hUTTk0N1RPOUNaOEo1aG9wclNKVzBEZWJaTEtvU3NONmd4UndJN3Nnc0V3V09DSG1vcWttd2JQOG01UDRwYkNkU1lOVEQ2Q3FySnE3bnNpZnZaTUdxWnU4ejlWdkV6M05lTVVOZ3llYWpjRnJfczR2c3VNT3lJQVBnYmpfYWRSNGhraHlVZjVFdmlzTnk2cXJOV0xBZnZvVmpreGJ5MHh3by1PRVJoTm8tVQ?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-31T10:08:06+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Top XTEND AI Robotics (XTND) Competitors 2026",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03NHBoeVhJcHVyYjRRNE0wSV9EZDNtb0pBLXMwVW9kRGtWZWxVQmtSQVVLaS00czB5RlBsaU1rdHM2WFpzb0hsbVBIQUZBUnI5MmNYTEVNZFpJME5JZlAwcWQyOHc2MW44VThYUURBYUU1WDItc3ozdGthVnprQQ?oc=5",
+   "source": "MarketBeat",
+   "time": "2026-12-31T07:54:27+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlBuRFdsZkNzc1djWXFlMFdxT0tFODU1NGl4SzBjMzBIZERKQjBqbXcwMTEzeDhVbW5MNk9YMWI4bXJfV1YtVFZoLWxfenljMzFVajMwdHg1dEtENTBRYjlna1lXaENjZzRHOFVMelg5clNCeTdvS2dfaGN0NVItZ0NpaHlTOVI5VFBRODU2SjM5bmV5WDlNTmJIb0NwSDlXRzl2empnWkdqSlpsdV9WZ3ZtY3dtcTFfb3p0UmpTTzRfc0F2bC1yaWZpbFVFRS1BRHc?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T06:03:01+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says \u2018Anthropic Needs SpaceX Right Now\u2019 \u2014 \u2018This Is Like China, US, Rare Earths And Chips\u2019",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGNwbTkxOW04TE5Ydjc5ZkhhOVdTZURnUUFmUWZ3VVhKZzI3RGhkWFMwbGxLN3hCTjRzcTFFMWd0eUo4ZnYyWk8zVVJ5dDJDOG5xemRCa0FhalFMdjM3OC1FRUZhY09waXY2emlReGV3d29HTUl2dkxrWFBNZzA2SlBfcjc2aWlkWDU3NHZ3QS1kYXh0YVVRSHJTV2dNQQ?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T04:31:40+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHpUSW9aVFJyRXpNMXpWS2JXU1ZGckFXMWpJZzVLU25wVW5BUlpRSDFHMi1ZWWxOaERHYWptU0tHNTgzb29uX1IxRUVkQ1RISU5nVC13OXR3bmstTHVibnR5MVJUNFhSYlVkLVZUa2xsaUlIelRtNDBxaTk0My15Rng5YnJySFRnUGUwSA?oc=5",
+   "source": "Nasdaq",
+   "time": "2026-12-31T03:20:00+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Stock (SPCX) Falls 2.3% on Reports of Claude Cutoff (Dec 30)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUHFFbUlaN01UeGZfQW9YOGlzc1N0MG5zV3BWb0NfMmh0a2Y4OTBScFlnTXI1Skt5emkwaUthdklPdUViU2RRU000a2VZU1hDYS1xUEJMTkpZQUhTY1l1WThHaU03Qmc4S1huUHp3b3pUUjB0V0o2eDVCN0drNm42bQ?oc=5",
+   "source": "Gotrade",
+   "time": "2026-12-31T03:00:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1FBemxHMWlwV2tCaDJNUVBaOGQzWktVTGZBeFZEc2ZYZ2pnR0xDMFEtOENJXzgxSHJaaXBzZ205NEVkYXhfX2tMWjBKbTNELV8wTmpSNks0R2tYX0pTenJCT0FVdDZQRFhpcjBVd2NCcUN1Q0RZQ1IxUGRQRHkyUlFMSVk5R19OdG9fRGEyWDB4ckR2YUhBbnpsWTMwa0xEeFo5RmlvdWRUNUo2VWRvbHVTeDA3Q2tnY2dicQ?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T02:13:00+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1FBemxHMWlwV2tCaDJNUVBaOGQzWktVTGZBeFZEc2ZYZ2pnR0xDMFEtOENJXzgxSHJaaXBzZ205NEVkYXhfX2tMWjBKbTNELV8wTmpSNks0R2tYX0pTenJCT0FVdDZQRFhpcjBVd2NCcUN1Q0RZQ1IxUGRQRHkyUlFMSVk5R19OdG9fRGEyWDB4ckR2YUhBbnpsWTMwa0xEeFo5RmlvdWRUNUo2VWRvbHVTeDA3Q2tnY2dicQ?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T02:13:00+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlRpRGdMUjA1RnRSSHRLZDh3b3FvOE1IMkhib3RpallvbmpfOUszQ2laQjg5bDY0Z2twenhSUGN2bGJZcHI0S1k3WlNnd01jYlB4YmowemtfbThrUm9wSDFKMHFTVkwwZ3FZRUlXWXA4bjhGQ3JFQ1F5TkNGd2paV2s3YWFoR1JiNVdJRUNhUm15YmtydnZ2YVJR?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-31T01:01:00+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVFvYzh1OHdhMjA5OE5NSDd5emFFdE5jS0g2UzNxeTNkQk9aV0twZXlFWXE5Z1dKckpoa2VReDlXRVhIMzZGTkQ5UWpOVUZLNGJFWDZ4SU5wcTAzQ1YwNGhsS0psMFltT2NsQnZsaTM5aVZTdHFKYThQVzBxQUxZMk1vdmZKczVOSDZMWndld0VjaEh2LTZuYnBlLTBfdw?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T22:57:02+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas (NASDAQ:ONDS) Stock Falls 1.8% - Time to Sell?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX3NSVXFEMXFGR1o2c3Zyc2pobTlfOEtydmp6WWRaYmJuakNjZFhEaDJsM0Fmb3lIRnRNTHc5a2NPdHFRdWk5S0hBZFpyZk8wdXViUU9ta2tTcEhYaTNwbDRXUWVLTVhESTdNYm40MEhIRHgwR1lXSGNobUo3U3MtaGFRWTZ6TlV6Y3JvWWpUTWNOdWNiTGxGcFBwVkFfS3RYUk9DZ1NxVWs?oc=5",
+   "source": "MarketBeat",
+   "time": "2026-12-30T22:47:12+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW9iRVRvTU1QLUtJQVR1ZlFyY1pfbXNKZjU4ajlXVzBQblRYN3QyU0pPMnZUYkVqYlRFU3NiSlRMdmtneDlKZHcwQ1VSdTM4WGlWVld5QXJRTzh1TVRUX2xqOURRNkNYTUo0Rk5BeTRMQ2Z3R1F3QTZzTGE1WkM1T0JxaXEtTjNCNzRPeTJmaGlkcGVYU0o4?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T22:10:32+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTND270115C00001000 Interactive Stock Chart | XTND Jan 2027 1.000 call Stock",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tTmtGTFFReVFmbUNhMHpMdVBKZ0lWQlJ3di1oOF9pZnFVZS1ZLVNEMS1zd2E1c212a3JmRFBIU09TemNVek1WWEFFUjJMd0VZZmNtYWctbUE3bm0tOUlwNQ?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T22:06:41+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "SPCX Stock Alert: Why Anthropic Just Blocked SpaceX from Using Its AI Models",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1p3TDFRU29jakhmUDhUTXJUNFNSUFl6UFExY2E2bGxFSS1DSlhkWS00SkkxS0xmSklFTlUwUnp2aDRKanlDeWo1RHdoTFhvYkZzQWdtVWhyXzlZLWxLbUtBaHlnTE1NZG8tUnQ5dndyVmNpX0xieW5xZTBtdzU0Rkh0c09QdV9wYVBDMEQyTUY5UTQ1QTJzTS1n?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T21:53:22+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEVHMTFCU1FOcExVa0IwNy1pbVFlR2Nlc3BxRUdHbHEwVHhuMllsR2xYaHpNVVFwMTN2ZmttdTZSWUpsbGs5ajdpY2w3QVk0UDU1TGlqSmw1emZhVldBWmJpZWx6LU1xbGFqS0FuandxUjR5aWFvQTY3U1czYi0tWG5mUnhualdHZUFnakdJbzRjMXkybmZab0htdjdOZTdxY09NT0JQYzFJbFNwcl9oRWtBRTlTMGNJWkZSa2x6WXVVM2RpNFIwVmR1ZDdjdXg3?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-30T21:38:01+00:00"
+  },
+  {
+   "t": "SPCX",
+   "kind": "news",
+   "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E?oc=5",
+   "source": "The Motley Fool",
+   "time": "2026-12-30T21:15:01+00:00"
+  },
+  {
+   "t": "NVDA",
+   "kind": "news",
+   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUxLc2xJT211b3Fqbkp3ZGllQXdhQU9rNGU3R0diMkRSRkZTeXFCUGs1NU9pZGl1UGZzSVJZRWtLLUNzNWQ4R0pUdnJwODI2ZFJWUEhER09wd1dpQW1jX0pYS1h1VnQ1cGc2ZlUtLVlRMU9uZDJIdnVHRTZZbU5UTnI5enBWWWd1bXhCS3NUTHMtaEZLUmtZd3REdmRNZFdoUGplVjV6UTRlMUg5NXBxdE1mc3JMV21ETnc?oc=5",
+   "source": "Nasdaq",
+   "time": "2026-12-30T20:20:00+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Why Ondas Stock Hinges On March Margin Results",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUpyc3pyV2hMS0lEQ3pUUFlINkRBUm5Sd2VwXzZrYzBkallCVkE2LXNMc251TnVFMXI1N0picDNueDctbDFvaUJjOU1VckkxcTNmRVduUWFUX1ZWU0VrQXAwNUdKV3VJMmJ3Z01xUng1ZUltSmI3S0xBZkZvZ0ZUejRTVWxIX2tTOHNST2lybk5MMTh1b1ZNVA?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T19:49:35+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Inside the Merger, Third Quarter Results and Segment Revenue: Xtend AI Robotics (NYSE:XTND) Stock Actively Traded Today",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT2xTYlJZUWE1RU9CUFhkYlBwekZNQU8xckRmMVR3aXpuYlhnbUw2Wm5taF9NWFNnTnJ5ZG90SUxQUDhaWUliVmdIUDhHY252SGpwTzJ0RHlFMkZkczBGVVJSaW9fbDdWa3plNFBsM0JzSTloZHY0dlBIRktONV92VUVDUXFyTFo3S284U3M4azljdUFzZTY5TGphc0NKUExHVVMtbF9pOXRXTDQ2emp4c2pncE5oRlp4NG9YT0UzWWdFTE9yWkJ3ZFVBczc4cDhOU0h3MTc0TDRaV2pvbzBzalFRSGw?oc=5",
+   "source": "kalkine.ca",
+   "time": "2026-12-30T19:04:00+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas (ONDS): 196M Warrant Shares at $24.91; Stock Near $5",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZDl4LWJ0Q0poSXFvc04xaGxfUnJiRWZXTzd2LVdROGVieGotNGRlT2d3VEg4TERocWNGbURXYjRuQVBnTUl2dF9SbUwtdzZsSzh5YzVYNkZ3TUtGSHkxSUU3RVphd0tUMF9zZ1VJS0ZJUkhFSWdRRGxVdUVWSmpLaFZ3SQ?oc=5",
+   "source": "FourWeekMBA",
+   "time": "2026-12-30T18:44:43+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTND270115C00005000 Interactive Stock Chart | XTND Jan 2027 5.000 call Stock",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OVTZTOVJqRjJfUkNScEhMVWFNaFFIQnIxOGxrSkNxN20yeUItcDgxSzMyTHptSnVnVU5sc1Z2ODV5Sk5xNVZueVo3dlNEMHk5aUFsUGxYRGdQLS1aeERtYmxR?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T17:53:49+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "3 Heavily Shorted Stocks That Could Make Bears Pay in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWU0U2pzUmcyYmp1NFpFNDEtbHlPWjFTeldwOFhBbV9KTk50am43aDV6WVg1U3EwT1gtNzgwX1NYN2JvcGpjeE91bEVaZDBpRmdHRlhxaG4zc1hLSzFaaWJOTFdRa0FvazZWTVUwUzk3b1kyTk5sdXpRd1N6Q0NVbDBHUlJKOFRmRzRlWHpWN2dvR3p2eEx2dTgwQQ?oc=5",
+   "source": "MarketBeat",
+   "time": "2026-12-30T17:18:07+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas Is Down 67% From Its January High. What Will It Take to Get Back to $15?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTdVcEZ6cFM3ZUxoWXFqMGFVR3Ruek9HNkRVRXFRaGdWUU0tNVdTUEVMdWhieW9ER2FqOGZnUzA2MUpRT0RVNDJxUlN1ajZXRl8tUTYyR1dxSzJMdVhnLVRSQjZoUENMNVBMVGc1MTA3WnZuT2hBbGI4dGlaN3BLT1hGaGtGOTRZZldrbFZTQ2Q4QXk0WWwxQWtQeFVRUG1MZnc?oc=5",
+   "source": "TIKR.com",
+   "time": "2026-12-30T15:04:57+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-30T08:00:00+00:00"
+  },
+  {
+   "t": "ONDS",
+   "kind": "news",
+   "title": "Ondas, Inc. (ONDS) - What Are Brokerages Thinking About This Stock?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUxKcV96UGZ0R2dXcXZGWjRuZ00wamNFbzJoWUFnd0g4UndxX0hnX015TjBuZDNnTDRidUxjc2Rxb2FqUzhTLVdqdGlfcm1Lakxhdmc5OVlUNEtFODR4NmxKVFlZT2VTZWV1a2xYRnFfRHRFbk9kbGg1cEJadk94Y1RHMzNvaUxVUnNTSFdVQVBuS2ZaV3VwcVItMEhTemw5SDZhSTJuc3gxek5TUkdOVmYyZnZXY3JXWUtodU5vZkE3Zw?oc=5",
+   "source": "MarketBeat",
+   "time": "2026-12-30T07:20:32+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "ZIM Integrated Shipping Services (ZIM) Following Dividend Tax Ruling Is The Valuation Already Priced In",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3NtVi1qNlZxTUFPZHAtNE9JNjVoX042M1hUOVd6OUI4UFVmc2ExdFhKUldIVEtDN0JLWWx1VlhzQzRSN1ZfakZ0WTA1dmFOUDFKcURCa0xCY1FIcnByNEYwNzIwQzlDWTJESUdiYWh0ci1RbW9jZjFtZElVbGR4b2xBalNEcFZveGZpbGVxdEtVUERpN1FDbWxBSHVSd2p1UmlQS3IzYjZnRzkzdzZrSTZ1WFJTaFFyRmNFcThTLXJYVUs2YkNqdldQZFp0MlR5M2g1bElEa3JJVWc2bnZ5S3J5T1AxaFVH0gHuAUFVX3lxTE16cDFXWTdIcWNUSktQejV4eU1SNVY0dTEzX2JERlVhT3lWTzJXb29EUkVYTlZFVy1jVDJnME55czRkUktKeGoxXzg1Wkw2Q0tzUVZGNzBQQ2xmTVpVakdzTjEtS3ZHaWMxMXI1NFVUekJEYTVkbTBxUUZ5aE1ORVZMYmk4RzkyTk1GREFiWXpnV3BOTkFyeXYyZHNTM1B4UTJVU3AxM2d6SG1kV1ltVzE4ZHlnY3BfdFUwZENRV2V6NlBHSU1HTmx0RUVyZzQ2bHYxVkJXUWFGUkJ1azRQSVFXUk5rdE9hWFRYTkxtNVE?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-30T05:13:23+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTEND AI Robotics, Inc. (NYSE:XTND) Stock Short Interest Report for December",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSmViQWJKckRXWWszR2tXbG9RLVdvUEl5cWN2bGh2UndMQy1XeTk2Q3BmUmtJRVd4SHh0Tl9tcVdicy1meEpqdkRfSTZZVHBVOTNfWVB2OWs2OEtHN3lQWmkxTVBZUWtkdGZEQmJadHB2R0hFdkJNQVBnNmFLeVR4NmJXZk1ZTnlkMWdUbnRiaW9RQmV3SmRkUXdXQVEwdHNDZHRvc1dsWmJlR0RJZEtCWE5FNUV3d3pENVFwMXZJRjNIZTdyZzQxNDF0TjFGNW8?oc=5",
+   "source": "MarketBeat",
+   "time": "2026-12-28T16:23:34+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Zim Integrated Shipping: The Merger Scenario Is Still Profitable (NYSE:ZIM)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWNNc0tHSVB3ODJlOTRsbC1sM3N3REhFeVNxTnByeWNCZVV2enlUaGpDM3ppVzZDMWI2dGFaMmtqa3dSUl9iZjlGMGlnTnRXSEhNbTFFUDQzTWhsc2VrNkxPQVhqMjZ1LWxsY0hJZ0JCZmlUZVN6RTBoQ3hjTzdUWEJ1TzhtMVY1dDdETkNTbnk0S2JzcGFwVU94ZDg5dlNsbWZLNkpzYw?oc=5",
+   "source": "Seeking Alpha",
+   "time": "2026-12-28T15:45:48+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "ZIM Integrated Shipping Services (ZIM) Gains A Reprieve From The US China Tariff Pause",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WcVp0NEhfSlRxM25zV1A2ZHZMUG96alVESUNOTTVZbHBrUTExbGJxZkEyRTQ3NlZFeDEyNmJjZGNTNTZCSVlvQ00wZlBIMW02NVFWV0Z4Ny0?oc=5",
+   "source": "Webull",
+   "time": "2026-12-27T17:40:40+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics Inc. (XTND) Stock Price | Live Quotes & Charts | NYSE",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ncE5SMUVjWGk2ME5oNE0yYmdIZ2VZX1Y4TW9laUtQVzFUTGpYd3J4YzNYckRLV1AzMklqUDhmM2twaWVwVndpdVhELUlIQQ?oc=5",
+   "source": "StocksToTrade",
+   "time": "2026-12-24T21:56:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
+   "source": "kalkine.ca",
+   "time": "2026-12-24T20:07:00+00:00"
+  },
+  {
+   "t": "NSRX",
+   "kind": "news",
+   "title": "Nasus Pharma (NSRX) Stock Price, News & Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4bFpLeS1VQk1Zckw4ajV4M0JIX0Q5RzBEeDItUDlQaHhlTEI2N1RCeEdLZmFFRGNoS1RVaDJJTWt0RFJubEwwd3JqaFVOTkpiZXB3?oc=5",
+   "source": "StockTitan",
+   "time": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics (XTND) Stock Looks Reasonable On New Defense Contract",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYlNhX2pwTDhVR3ZLaDlmenFlcHh5UlhncktqY2pfNDFrRHBlcS1mckowSGM0T2NTWk10c05XbEtYU2lTV1FMc2xESURReUsyMXlZbHpJVDhZY3Z3VjJQSHMxVGdjQ0xEdnVNdnp5LUxZdUxzV0RlLUJDOFVtM3k4VW45ZG1RdUpuakFXMnVENjNzeThET182c1lrcHI5aXRSbXc3N0x2UmgxanZtSjY1REVDaGdiR29IR1lnV29mcDhwQzJGcXpKSEhndkNocUFqSktsQW9n0gHbAUFVX3lxTFBweWhZSWFROXBnSHpxRmtkT19lbWlEOE1ucDNOWTBhQjNyYlp3NHcyemJoUG1rRDJfdVZfRmc3UGVxSE1KWTN2RGhHR1FjV2FSX2JzRmhDWDlieG9EaXFnT2hjcDNDb0U0MW1nNVpPc3B0ei1pXzIzSUNqZ0YtYWo0bk1JU0J2VUdiTUt3ZjdQLUN4dUZwSDV0RHRBNU9HX21MOGdWb1kwMEJLQ1JoOXRnNnNvLUR3TExnSzY0dkVyWmR1Wmo4ZUZ4dnhpRG9wSkZDV214Vjl0d2paOA?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-23T19:12:25+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTND270115P00002000 Interactive Stock Chart | XTND Jan 2027 2.000 put Stock",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sSVNuNWdQOXRrcDRTNlJZa0tFSE5FUDRCSzRSdUJmbGtCZzFBZXBhcjI1OEctd1lBakQ5dklVSzZQVmlvRlFkM1JuOVV3LS10XzcwUmJJRVFQSEZ6dW5rNQ?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-23T13:12:59+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Are You Looking for a Top Momentum Pick? Why ZIM Integrated Shipping Services (ZIM) is a Great Choice",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEN5bzc5SlluZTRnWVBHMi1mZ05ueGhlVy1ITmNYcFlON3RRdVJmbFlhUHE5dExHVG5qdFJrU2c5OXFkXzZ0ajdDeUgtUzBoSzNzTHU0UjlZQjZEam1jZXg0dHFUc1AxQmJRaXRZNmJSYTJEN1FZd3hESU9tRDdYUUpTdGpCc0kyeVJSYm9BTlZrQk1QU2xjbHNn?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "t": "ODYS",
+   "kind": "news",
+   "title": "Odysight.ai Stockholders Approve Incentive Plan Amendment and Director Elections",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV0Y1VDhDX09HLXM4UVpKSUVXSFZGdUdHNkU3c2U0bFZrRzc3ODF1ZVJJck1zN0ZHOGRhOTd3akdXcDdiZU5RV0FtU0dOS0p5MDJSTlViWk1uNjk5bzhJcUZBbVljYWtKMXVQcDJsRDRVbm5vRmZDMUg2SHNHOHpycTNCNWhtNzRHNTh5d0J4UUM5QzFEVkJMX3NfNnVXR0RYOWkwaXVKQWFkdFlIcmtkQm43enhHRTdkUHpyYWNQczZIRXBSb2Q0bWxBSHRvTHczeDFzWnMxd3NpaUNUUzRQSWpOM3Zza1o4QUhEb1ZhQ2x6LXc?oc=5",
+   "source": "The Globe and Mail",
+   "time": "2026-12-23T00:38:11+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "ZIM Integrated Shipping Services Ltd. Market Cap \u2013 NYSE:ZIM",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kaFFydzV6ZkhZekRmalhiWXJjcjhBYnhXLU9mY0dwYVFQcGR2M2ZXSHBJOExzdkFwTk1EZzlrNU9uR2FCS1lQZDc3R1VjTnZiLXVrTVhtZjZXS1RlZ3hjOU9fQmxibTZVeU12aXk3cUVKcUZMZUE?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-22T20:14:38+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Weathernews and Veracity by DNV Connect Platforms for Vessel Emissions Reporting",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVN4Y1hSdGhqVHJuYTdZVHNqdGs2TzNXQzJ4Y29CNTFIMHBIR1REVXpNTmFUNE9HV2V4ZTFLem5ZUUhaaklRcWRzODZSSUh0WlZIZUlpNFBGMXdKU3JzQjdJQlVlNWNGX3Y2TTNxejVBVWcwbnJ0Si1MUWVfekpCajhqb2lmSHRUcjZCT09zLVNGa3N0UzhIckZXOWRoWkx2WFpsaEZELXlSbzBYYnhXWklGQlhaUW5SMTI3RnV3bFpWdw?oc=5",
+   "source": "Ship & Bunker",
+   "time": "2026-12-22T02:59:20+00:00"
+  },
+  {
+   "t": "ODYS",
+   "kind": "news",
+   "title": "Odysight.ai 2026 Annual Meeting: Directors Elected, Plan Shares Raised",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0dBUGVCMHdQczFUMG1JcXg4ZHFZZkJDOG1hT2pnZ1ZaWXdJSzRFak9OOUN6eWNqWlVPRGg2SVFRSkQwQVlPTE5fRzhGanJDTjllUlAxLThNdzdPakZ3UDlBYWpCdkl5MW5samc0N0pFQTZtcERwOFR6NTY4Nkoxd29iYVZwSHhGUThyY0Y4c2llWlA5dGhTalVuUUFOMFFaazBmU3gzeUVidw?oc=5",
+   "source": "kalkine.com",
+   "time": "2026-12-21T08:00:00+00:00"
+  },
+  {
+   "t": "ODYS",
+   "kind": "news",
+   "title": "Odysight.ai Inc. Stock Price Prediction: Today, Tomorrow, Next Week (ODYS)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WZXJTWThkdi1Wdk1uS1ZIRVotU1c4dFJPSHkybnU3ZE1OUVJHMTVLd2ZMMF9Sa0xJSWd5UmdqTmlRcmhaXzJVNG5hbjBySWVJemdOMUQxS29rSHZLOFBNanVuc0FFQm5pbklwTDlZTUkta201NnVseUc1WQ?oc=5",
+   "source": "Traders Union",
+   "time": "2026-12-20T12:14:10+00:00"
+  },
+  {
+   "t": "ODYS",
+   "kind": "news",
+   "title": "Odysight.ai Inc. Common Stock (ODYS) Stock Price and Data",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcVV5VnhrLUlGWjVQRExSeEd2bVQ1MHFlVWRNWENMblZoMjZOZC12eEc5VmRXVnZaVmNQLVpIdzZPZzBMRWNZbmppakwwdGhORXRxcGhVVmJ4ZEhEcmx1aWJ5eFVueDk5?oc=5",
+   "source": "Business Insider",
+   "time": "2026-12-19T21:45:56+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTEND AI Robotics subsidiary signs up to $10.2 million defense contract",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdk5PT0h3MUhjV21hSGlwWmJjMlhSc2U0X1c1V3NUZ205YlJoaFpFVTBDY2lpb2IzT2JlMnFldGh1NkltSGF3eUxfVUVESDFwR21iOHhVWV9VNldxYlZkSDc5UkpVZnhFTFd3UksyZGZpajVUYzVCaUpnSGljUkhVM3NDTU80aUNjNGs4N3JaSmpnOHNpdjNPdGZTY1FiY1FHQlBOZDV2THFXNHlQNHpQUWF5al9YMEFSTFFIQzk2dW1yQQ?oc=5",
+   "source": "scanx.trade",
+   "time": "2026-12-16T08:00:00+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Did Unfiled Shipping Pact Just Shift ZIM Stock\u2019s Investment Narrative?",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQU5zQklXcmJ4eVhsdnF5ZGFqWDdGM3MxTjVtOV9aOXlVTWpRNzZWN0pLYVFWRGE3ZXpIejNqbFppVFRKZkZsUk1IZjlnNllPblg1dTFaM3BITlF2WDRvcGpKMFh2TTJVU1Q2d19QcWs3NmlTREViMFplRDRoZTZxb2lRYWVyZk9lTzJiTEtxeHk1R0RzRm9INkl0d1dZUEF5d3BFVlEzcG1aclZxV01VRGJUUEJ1aE5mU2oxTVdfU25TVExoOHlUUHB3MTh2WkFxN3FGU2ZWOHplZDJ5TzlfdGxOcXFkc1Jad0HSAe8BQVVfeXFMTWhFR2hzQmZZdFVGb0M3a0E3LVhTeDNKZW9uNVo1T0sxWTZxTVByalZfbXF0M004ejdZY1p2b1IwNVBJTXVDM1lUV2ZSdllqUnRaaU5IY3Jzdm9yQVhaMzVkOWszRnBnaC1oWUZsaEhuanNmUzlMczhhRjdFLUtkUmRYN2tjd2l4U2d0YmtyR3gwYWlCQzBIVU1fUDN3WHZHNzMtU3M3V2dlaUZXdTRzYTdmellOQnVWaExlcmZ5cUJuSG5CdWNmUTM3cU1PM05LTC1DdkpnSTNBb1VlNUwxVDF6WG52UjFOVUJNRm5qTU0?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-16T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Is Xtend AI Robotics (XTND) Undervalued After Its 72% Jump?",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWktZXBMS1gyVS1kLXRoT0d3VzBoRnlsa0dUdFhFYXBlRHZwSmRIN1JmWm5nRjFpRVJzSmZWQ2R4MkM1VWczTXFhTHZBWm5EeHVZM1dUNVYybzB2VnBtYnpZZlFJZVFZVTFsT3NpaktqRzJOMnVVUHVDLVpja3dqUXJnZ0hiX1BDUE1OT0JIbUZNajdEWWZoRGVqUmtBZUFkcEtMWldnQ0JoMFhxWk5uUzNtWDFPQURNQWJnMkNpd3IyMjdUaUtZUmprTVRnT1HSAdQBQVVfeXFMTWZYME41dkNtcFJKZWRaX0RFNkZrQ3VWSlAxX01RSjcyQkd1YzVQdEl0VHVjZFdCYkpXUVJRQmg1dFRVME5BNjlWeVZHYWs3Z2VnNXl5azJUMnlHb0hRVkFyencydzBPTHZpMDZoRmFnaXJJMTZDVUI2bTl4c01TcFN2ejVxejFwS05DZ2ZEbVBidGtFSWtoTmZCemQ3WUctMzhmandOemlNSElGM2tRZS1fNjVxYy1UbldHN1B5dHJ0dE00bTNBM19NZDBocmRUU2RFcS0?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics drops 11% as Russell index additions and drone program invitation coincide with gains cooling",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUM0VktyRDBhMEhTeC1SM2pHVzJibmkzNXBQMEhOWC1DMi1EcnV0VDBkbTV6b2lqb1NvYjY3cUtMeGFsRU5ma2N0UV9XUDU1My1hd083RFpab0NhTklnVUdlTHJCMHZ3cUUwemJGQnU2aTlybjZoUE9PeURZSEh4S2FQX3pIbmx2U1dkQzV3clNSNmc5RFFhN01CT1FZMlhJQkFlX3lISHd6R0FZclJ3VlVpcFRiX0x3LURvNlVyMUJxQUtrTzRr?oc=5",
+   "source": "Seeking Alpha",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTEND AI Robotics Added to Russell 3000\u00ae and Russell 2000\u00ae Indexes",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWpzUG51TjlIenJKWlljMUpsTE96b1NPYUs3ME16MURzbzRHTU1UVWFTUkp3OVV3blFNT1FrcWo0QjJvem5GSTFRTXJEUEhpZnVvWGZrOUFWT0J4ejlDVG1fWXRBeUZRVE54Q0QtcE1YMi1BTDc0S3FtaGRRRE1mdjlPdThLejlXUnl0NWJWZXVEejFGMHFmRlpSWmY?oc=5",
+   "source": "Yahoo Finance",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTEND AI Robotics (XTND) gets Gauntlet III drone invitation",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1pBYWdWRjNzbkZ0QVYyS1lGTXFhWFNJY1FxNVFkVUJfaTN4cFd5QkVoMzdTYkJGQnRfeGdVcUZWUU1oTkJwc2RfdmR5YzhONERndGdiYnpyRFEtbGpZU01kckJkMFc0TmFEZU45bWtRTkxYbV9GSkl0MEJWSjdzNGN4X2F2ZHdS?oc=5",
+   "source": "Mugglehead Investment Magazine",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "Xtend AI Robotics, Inc.(NYSE:XTND) dropped from Russell Microcap Growth Benchmark Index",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM3RtQl9kSFo3Y0pXOUljbkQ4NUxjWThjQjJ1VDVyVThCcHNTb3ZPZ2ZSaXVraFc1MTdLUmhKLW9ockY2OXlaM193d2dmVmpvUGZDMlY5MDlWSXlvMHJvTTUxZi1zeEh1dGJlSFIybk5wbHcwMERSdl9wRHFMXzEwVXRDWFlKRktmekt1NUUxX2Z0VHdoWGxBTmtvN0ZJbmx1cXNnRE0wMU05b0hFT0ltN2g2WU0zNkJfU2d3ejJ0V3BGNU9EVy1mUFhwcjFvSVd5elg4?oc=5",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "XTND",
+   "kind": "news",
+   "title": "XTEND AI Robotics subsidiary invited to US Drone Dominance Gauntlet III",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmZmZmE3QXgxdllkMFNYR2tqUUdRWDZDWTFZaDFhdkFvWXZ0MFV0OTFvdl9WeUc0SWxUN2NseGo1Z0NYZjlLN05jMG9iQkozTFJld1FWX0E4ZTZnU2ZPOGZsM0JoeWE4RkR3dXdYdHd6bmJDWlF0bHJ2RjFoZF9zQ1lVdDh0OHUtanA5TnFkVjRwa0RqYXRyZVc3YXB5b3ltVXd5NHdqSXNmdTF1NjdZM1pEYnBkLS00dHFiR0llSkU4dmc?oc=5",
+   "source": "scanx.trade",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "ZIM Integrated Shipping Services Ltd. Announces Submission of Revised Proposal for Post-Closing Operations by Hapag-Lloyd AG to the Israeli Government Companies Authority",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlBsbXdkd0tCQVA0V1FPbkY2dHZyenY3LVkxTi1RNmlZVndaWkJ0bDlnUDBrMlIyalYwRHE2NWxLUGF3Q0VrQWp0aXI1VTZENXFZMDFkdkNEY1RQeS1tUEFKU291ck9hbW1QaHpub2xqaEtSYzN1enZVczFqcW1JRjE1d1pzcU96SmRZREpCTWFpdW9EREIzNUpHWVRxaWlKbjg0MHRWbTUwSG45dnU2NldOMWxMYnZvRHNR?oc=5",
+   "source": "Nasdaq",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Hapag-Lloyd revises offer for ZIM Integrated Shipping (ZIM:NYSE)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmI0ZUQ3RF9TbEpxU2pXb1lqNUVVMlVoQzNnZzhHSEptY1hfUHR2MjFoUzNWOGhOQWpXd2JIRktUX3Bnd0kwLXIwUUdVeWdNSW9FdnRlUzRGQVl1NUdlS0NoTmo0TENDR1ZuSFk0dzFtYzZndV9xYjQzU2M5UHlPRFJCUEt5ZmZ3VzhtY2l6NWt4Ulg3WlE?oc=5",
+   "source": "Seeking Alpha",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "t": "ZIM",
+   "kind": "news",
+   "title": "Form 4 ZIM Integrated Shipping Services Ltd.: Arik Elimelech (EVP HR & Organization) For: 27 November",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUktXQXIySkwzZkRkeWhjSF95NTB6VS1GY1lITUlMQWpQQ0FzZXBGaFY2bDFWSkdRVjdBczhFY1diM3dkWXFscjBka3BDa3lUQzJSRjVLX1d1SjRoTF9tZTVHMy1wMjZTSG05UjFVWjBDcjlLeFh2NEJDeGhkZFNCOEx6YlJ4dFBWbmtna3dRMmpQZnh6TU9sbFc1RGd3NWVXZmlJXy1ScWVZSGNmWUExVWo2MU93VDFQRnhYWU1MTmpoUTkzanZFQWdXa0hieTVNVmd1TEhmTEdCWWxZcVZrXzVPbkVtWElBTV9rTA?oc=5",
+   "source": "Investing.com UK",
+   "time": "2026-12-13T20:46:00+00:00"
+  }
+ ]
+}
